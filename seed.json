@@ -1,0 +1,83 @@
+{
+  "items": [
+    {
+      "id": "p_101",
+      "name": "Wheat",
+      "category": "Grain",
+      "storageType": "Silo A",
+      "temperatureC": 22,
+      "status": "in_storage",
+      "quantity": 1200,
+      "unit": "tons",
+      "expiresOn": "2025-09-20",
+      "outputs": [
+        {
+          "date": "2025-08-01",
+          "amount": 200,
+          "destination": "Mill A"
+        }
+      ],
+      "history": [
+        {
+          "date": "2025-08-15",
+          "delta": -50,
+          "note": "sample test"
+        },
+        {
+          "date": "2025-08-10",
+          "delta": 100,
+          "note": "received shipment"
+        }
+      ]
+    },
+    {
+      "id": "p_102",
+      "name": "Corn",
+      "category": "Grain",
+      "storageType": "Silo B",
+      "temperatureC": 24,
+      "status": "in_storage",
+      "quantity": 900,
+      "unit": "tons",
+      "expiresOn": "2025-10-05",
+      "outputs": [
+        {
+          "date": "2025-08-05",
+          "amount": 150,
+          "destination": "Biofuel Co"
+        }
+      ],
+      "history": [
+        {
+          "date": "2025-08-12",
+          "delta": -25,
+          "note": "quality discard"
+        },
+        {
+          "date": "2025-08-03",
+          "delta": 75,
+          "note": "received shipment"
+        }
+      ]
+    },
+    {
+      "id": "p_103",
+      "name": "Soybeans",
+      "category": "Legume",
+      "storageType": "Warehouse C",
+      "temperatureC": 20,
+      "status": "in_storage",
+      "quantity": 650,
+      "unit": "tons",
+      "expiresOn": "2025-08-30",
+      "outputs": [],
+      "history": [
+        {
+          "date": "2025-08-14",
+          "delta": 120,
+          "note": "received shipment"
+        }
+      ]
+    }
+  ]
+}

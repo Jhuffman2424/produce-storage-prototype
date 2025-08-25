@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --muted:#9ca3af;
+}
+body{ @apply bg-bg text-gray-200; }
+.card{ @apply bg-panel/90 border border-gray-800 rounded-2xl p-4 shadow-xl; }
+.badge{ @apply border border-gray-700 rounded-full px-2 py-0.5 text-xs; }
+.badge-warn{ @apply bg-amber-900/20 text-amber-300 border-amber-700; }
+.badge-ok{ @apply bg-emerald-900/20 text-emerald-300 border-emerald-700; }
+.input{ @apply bg-bg border border-gray-800 rounded-xl px-3 py-2 outline-none text-gray-100; }
+.btn{ @apply rounded-xl font-semibold px-3 py-2 bg-accent text-gray-900; }
+.btn-ghost{ @apply rounded-xl px-3 py-2 bg-panel border border-gray-800 text-gray-100; }
+.small{ @apply text-xs text-gray-400; }
